@@ -1,0 +1,14 @@
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\bin\Debug\net9.0\HelloWorld.exe
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\bin\Debug\net9.0\HelloWorld.deps.json
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\bin\Debug\net9.0\HelloWorld.runtimeconfig.json
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\bin\Debug\net9.0\HelloWorld.dll
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\bin\Debug\net9.0\HelloWorld.pdb
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\obj\Debug\net9.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfoInputs.cache
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfo.cs
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\obj\Debug\net9.0\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\obj\Debug\net9.0\HelloWorld.dll
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\obj\Debug\net9.0\refint\HelloWorld.dll
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\obj\Debug\net9.0\HelloWorld.pdb
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\obj\Debug\net9.0\HelloWorld.genruntimeconfig.cache
+C:\Users\YaBo\OneDrive - Leuchter IT Solutions AG\Desktop\BBZW\Modul 319\Hello World\HelloWorld\obj\Debug\net9.0\ref\HelloWorld.dll
